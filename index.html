@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Makhan Birthday Roast</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <canvas id="fxCanvas" aria-hidden="true"></canvas>
+
+    <section id="screen1" class="screen active">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="card hero-card">
+        <p class="eyebrow">16 May Energy</p>
+        <h1>Happy Birthday, Khushboo <span class="butter-tag">Makhan 🧈</span></h1>
+        <p class="lead">
+          Thoda late sahi, but vibe full on time pe hai. Aaj ka project specially for
+          the girl who is equal parts cute, dangerous, behen, daughter, and certified
+          short-height chaos machine.
+        </p>
+        <button class="next" data-target="screen2">Open the bakbak</button>
+      </div>
+    </section>
+
+    <section id="screen2" class="screen">
+      <div class="orb orb-c"></div>
+      <div class="orb orb-d"></div>
+      <div class="card">
+        <p class="eyebrow">Security Check</p>
+        <h2>First confirm, who are you?</h2>
+        <p class="hint">Only the real Makhan can pass this test.</p>
+        <div class="button-grid">
+          <button class="option" data-action="wrong" data-message="Nahi ji, normal insaan itna drama carry hi nahi kar sakta.">Very calm and peaceful person</button>
+          <button class="option" data-action="wrong" data-message="Height mein compact ho sakti ho, personality mein bilkul pocket-size nahi.">Tall innocent angel</button>
+          <button class="option" data-target="screen3">Hot-head pocket rocket</button>
+          <button class="option" data-action="wrong" data-message="Thoda soft toh ho, but sirf 12 seconds ke liye.">Softie with zero anger</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen3" class="screen">
+      <div class="card">
+        <p class="eyebrow">Relationship Status</p>
+        <h2>Mera aur tumhara scene kya hai?</h2>
+        <p class="hint">Ek hi answer accepted hai, baaki sab fake news.</p>
+        <div class="button-grid">
+          <button class="option" data-action="wrong" data-message="Friend toh ho, but bas itna bolna underacting ho jayega.">Just friend</button>
+          <button class="option" data-target="screen4">Bhai-Behen coded</button>
+          <button class="option" data-action="wrong" data-message="Arre daughter mode bhi hai, but full title nahi ye.">Only daughter vibes</button>
+          <button class="option" data-action="wrong" data-message="Enemy bolne wali energy tumhari hai, sach nahi.">Professional fighter</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen4" class="screen">
+      <div class="card long-card">
+        <p class="eyebrow">Official Makhan Report</p>
+        <h2>Some truths jo bolne hi padenge</h2>
+        <div class="roast-list">
+          <div class="roast-item">
+            <span>01</span>
+            <p>Tu gussa itni jaldi hoti hai jaise charger lagaate hi 100% pe jump maar diya.</p>
+          </div>
+          <div class="roast-item">
+            <span>02</span>
+            <p>Height thodi si short hai, but arguments full HD widescreen mein aate hain.</p>
+          </div>
+          <div class="roast-item">
+            <span>03</span>
+            <p>Naam Khushboo hai, par mood kabhi kabhi mirchi spray version bhi ho jata hai.</p>
+          </div>
+          <div class="roast-item">
+            <span>04</span>
+            <p>Tu ladti bahut hai, lekin apnon ke liye care bhi utna hi silently karti hai. Bas style thoda WWE jaisa hai.</p>
+          </div>
+        </div>
+        <button class="next" data-target="screen5">Theek hai, aur bolo</button>
+      </div>
+    </section>
+
+    <section id="screen5" class="screen">
+      <div class="card scan-card">
+        <p class="eyebrow">Makhan Temper Scanner</p>
+        <h2>Tap karo aur dekho result</h2>
+        <button class="scan-button" id="scanButton" type="button">
+          <span></span>
+          <strong>Scan Mood</strong>
+        </button>
+        <div id="scanResult" class="scan-result">
+          <p class="scan-line">Reading detected...</p>
+          <p class="scan-line">Cute face found.</p>
+          <p class="scan-line">Bhai pe gussa karne ki ancient habit also found.</p>
+          <p class="scan-line">Final result: Makhan outside, mirchi inside.</p>
+        </div>
+        <button class="next hidden" id="scanNext" data-target="screen6">Accepted. Next page.</button>
+      </div>
+    </section>
+
+    <section id="screen6" class="screen">
+      <div class="card">
+        <p class="eyebrow">Bhai Message</p>
+        <h2>Ab thoda genuinely sun lo</h2>
+        <p>
+          Jokes apart, tu mere liye honestly ek behen jaisi hi hai. Tu mujhe Bhai bolti
+          hai, main tujhe Behen bolta hoon, aur kabhi kabhi daughter bhi because tumhari
+          nautanki level bachchon se zyada hi advanced hai.
+        </p>
+        <p>
+          But sach ye hai ki tu apni jagah alag hai. Tu irritating bhi hai, funny bhi,
+          short-tempered bhi, but dil ki achhi hai. Aur jo apne log hote hain na, unko
+          roast bhi full haq se kiya jata hai.
+        </p>
+        <p>
+          May 16 wali birthday girl ko bas itna: khush reh, mast reh, thoda kam fight
+          kar, thoda zyada has, and jo bhi kar full confidence se kar.
+        </p>
+        <button class="next" data-target="screen7">Last surprise</button>
+      </div>
+    </section>
+
+    <section id="screen7" class="screen">
+      <div class="card final-card">
+        <p class="eyebrow">Final Verdict</p>
+        <h2>Happy Belated Birthday, Makhan 🧈</h2>
+        <p class="lead">
+          Tu short hai, tu gusse wali hai, tu ladaku hai... but tu apni hai.
+          Isliye special hai.
+        </p>
+        <p class="final-note">
+          Stay blessed, stay crazy, and please aaj ke liye Bhai pe thoda kam chillana.
+          Warna next version mein aur zyada roasting aa jayegi.
+        </p>
+        <div class="button-grid final-actions">
+          <button class="next" data-action="burst">Celebrate Again</button>
+          <button class="option ghost" data-target="screen1">Start Over</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" aria-live="polite" aria-hidden="true">
+    <p id="toastText"></p>
+    <button id="toastClose" class="ghost small">okay lol</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
